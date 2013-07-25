@@ -27,8 +27,7 @@ Sjtu Onlinejudge(acm.sjtu.edu.cn/onlinejudge)是一个在线的评测系统。�
 
 **6、P1000的样例程序**
 *C*:
-<pre><code>
-#include <stdio.h>
+<pre><code>#include <stdio.h>
 
 int main(void) {
     int a, b;
@@ -36,10 +35,9 @@ int main(void) {
     printf("%d", a + b);
     return 0;
 }
-</code><pre>
+</code></pre>
 
-*C++*:
-<pre><code>
+*C++*:<pre><code>
 #include <iostream>
 
 using namespace std;
@@ -52,8 +50,7 @@ int main(void) {
 }
 </code></pre>
 
-*Java*:
-<pre><code>
+*Java*:<pre><code>
 import java.util.Scanner;
 
 public class Main {
