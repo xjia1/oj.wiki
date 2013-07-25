@@ -37,7 +37,8 @@ int main(void) {
 }
 </code></pre>
 
-*C++*:<pre><code>
+*C++*:
+<pre><code>
 #include <iostream>
 
 using namespace std;
@@ -50,7 +51,8 @@ int main(void) {
 }
 </code></pre>
 
-*Java*:<pre><code>
+*Java*:
+<pre><code>
 import java.util.Scanner;
 
 public class Main {
