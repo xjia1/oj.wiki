@@ -12,7 +12,15 @@ Sjtu Onlinejudge(acm.sjtu.edu.cn/onlinejudge)是一个在线的评测系统。�
 
 **1.2 使用语言**
 
-目前在线评测系统提供3种语言供用户选择，包括C、C++、Java，用户在提交程序的时候必须选定使用哪一种语言。要注意不要使用一些编译器的特性，这样会导致用户所提交的程序在用户自己的编译环境中能正确运行，但是在评测系统上运行错误。目前评测系统采用的编译器版本为:gcc 4.5.2
+目前在线评测系统提供3种语言供用户选择，包括C、C++、Java，用户在提交程序的时候必须选定使用哪一种语言。要注意不要使用一些编译器的特性，这样会导致用户所提交的程序在用户自己的编译环境中能正确运行，但是在评测系统上运行错误。目前评测系统采用的编译器版本为:
+
+*gcc (Ubuntu/Linaro 4.5.2-8ubuntu4) 4.5.2*
+
+*g++ (Ubuntu/Linaro 4.5.2-8ubuntu4) 4.5.2*
+
+*java version "1.6.0_22"
+OpenJDK Runtime Environment (IcedTea6 1.10.6) (6b22-1.10.6-0ubuntu1)
+OpenJDK 64-Bit Server VM (build 20.0-b11, mixed mode)*
 
 **1.3 关于评测**
 
@@ -106,7 +114,6 @@ public class Main {
 **2.2.5 显示/隐藏/删除比赛 Show/Hide/Remove Report**
 
 助教可以选择某一个已有的比赛后进行显示、隐藏的操作，同时也可以选择删除不需要的比赛。
-
 
 
 
