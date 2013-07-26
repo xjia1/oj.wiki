@@ -28,6 +28,8 @@ OpenJDK 64-Bit Server VM (build 20.0-b11, mixed mode)*
 
 其中各类评测结果的意义如下：
 
+*Judging* 评测中
+
 *Accepted* 正确
 
 *Wrong Answer* 答案错误
