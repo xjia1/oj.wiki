@@ -50,8 +50,8 @@ OpenJDK 64-Bit Server VM (build 23.25-b01, mixed mode)
 
 **1.5 P1000的样例程序**
 
-*C*:
-<pre><code>#include <stdio.h>
+```c
+#include <stdio.h>
 
 int main(void) {
     int a, b;
@@ -59,12 +59,10 @@ int main(void) {
     printf("%d", a + b);
     return 0;
 }
-</code></pre>
+```
 
-*C++*:
-<pre><code>
+```cpp
 #include <iostream>
-
 using namespace std;
 
 int main(void) {
@@ -73,10 +71,9 @@ int main(void) {
     cout << a + b;
     return 0;
 }
-</code></pre>
+```
 
-*Java*:
-<pre><code>
+```java
 import java.util.Scanner;
 
 public class Main {
@@ -87,8 +84,7 @@ public class Main {
         System.out.println(a + b);
     }
 }
-</code></pre>
-
+```
 
 ####第二部分 助教使用
 
