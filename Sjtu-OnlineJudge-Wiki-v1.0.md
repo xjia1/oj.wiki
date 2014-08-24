@@ -22,6 +22,8 @@ g++ (Ubuntu 4.8.2-19ubuntu1) 4.8.2
 java version "1.6.0_32"
 OpenJDK Runtime Environment (IcedTea6 1.13.4) (6b32-1.13.4-4ubuntu0.14.04.1)
 OpenJDK 64-Bit Server VM (build 23.25-b01, mixed mode)
+
+Python 2.7.6
 ```
 
 **1.3 关于评测**
@@ -86,6 +88,10 @@ public class Main {
 }
 ```
 
+```python
+print sum(map(int,raw_input().split()))
+```
+
 ####第二部分 助教使用
 
 **2.1 添加题目**
@@ -117,5 +123,4 @@ public class Main {
 助教可以选择某一个已有的比赛后进行显示、隐藏的操作，同时也可以选择删除不需要的比赛。
 
 Current Admin's Contact: hotdog3645@gmail.com
-
 
