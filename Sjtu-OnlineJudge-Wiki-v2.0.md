@@ -148,8 +148,8 @@ data/文件夹中为测试数据，输入数据文件名为*.in，输出文件�
 
 **2.2.4 创建一场比赛或作业 Create Report**
 
-比赛或作业都是一场report，助教填入Report名称、是否可见、起止时间、比赛所包含题目的ID即可顺利地创建一场Report。
-若Report的title中包含“作业”或"Homework"则将创建一次作业，否则将创建一场比赛。可在user list中写入参加学生的用户名，则这部分用户将自动加入这场report，其他的用户依然可以在report开始后手动加入。
+比赛或作业都是一场Report，助教填入Report名称、是否可见、起止时间、比赛所包含题目的ID即可顺利地创建一场Report。
+若Report的title中包含“作业”或"Homework"则将创建一次作业，否则将创建一场比赛。可在user list中写入参加学生的用户名，则这部分用户将自动加入这场Report，其他的用户依然可以在Report开始后手动加入。
 
 **2.2.5 显示/隐藏/删除比赛 Show/Hide/Remove Report**
 
