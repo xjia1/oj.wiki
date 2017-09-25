@@ -1,6 +1,6 @@
-###Sjtu Online Judge 使用手册
+### Sjtu Online Judge 使用手册
 
-####第一部分 学生使用
+#### 第一部分 学生使用
 
 **1.0 关于OJ**
 
@@ -92,7 +92,7 @@ public class Main {
 print sum(map(int,raw_input().split()))
 ```
 
-####第二部分 助教使用
+#### 第二部分 助教使用
 
 **2.1 添加题目**
 
@@ -122,4 +122,4 @@ print sum(map(int,raw_input().split()))
 
 助教可以选择某一个已有的比赛后进行显示、隐藏的操作，同时也可以选择删除不需要的比赛。
 
-Current Admin's Contact: hotdog3645@gmail.com
+Current Admin's Contact: i@evensgn.com
