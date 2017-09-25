@@ -23,7 +23,7 @@ java version "1.6.0_36"
 OpenJDK Runtime Environment (IcedTea6 1.13.8) (6b36-1.13.8-0ubuntu1~14.04)
 OpenJDK 64-Bit Server VM (build 23.25-b01, mixed mode)
 
-Python 2.7.6
+~~Python 2.7.6~~ (Python support is broken now.)
 ```
 
 **1.3 关于评测**
