@@ -96,7 +96,36 @@ print sum(map(int,raw_input().split()))
 
 **2.1 添加题目**
 
-网页端没有添加题目的途径，需要将题目所需文件打包后由管理员上传。
+网页端没有添加题目的途径，需要将题目所需文件按照以下所述格式打包后由管理员上传。
+
+**2.1.1 题目文件夹格式规范**  
+每道作业题的目录结构为：
+```
+/题目文件夹
+	/data
+		1.in
+		1.out
+		2.in
+		2.out
+		...
+	problem.conf
+	problem.text
+	solution.cpp  
+```
+
+problem.conf为作业题参数配置文件，其中参数意义说明如下： 
+* title: 填写题目名称，支持中英文，请避免使用特殊符号如“&”、空格、括号等。  
+* author: 题目作者，支持中英文，同样请避免使用特殊符号。  
+* case\_count: 测试数据数目。
+* case\_score: 每个测试数据评测通过的得分。  
+* time\_limit: 程序运行每个测试数据的时间限制，单位为ms。  
+* memory\_limit: 程序运行的空间限制，单位为kB。  
+* secret\_before: 在此时间前题目被隐藏，格式为YYYY-MM-DD HH:MM:SS。  
+
+problem.text为题目描述，使用markdown语法。  
+
+solution.cpp为题目标准答案程序，使用标准输入输出。  
+data/文件夹中为测试数据，输入数据文件名为*.in，输出文件文件名为*.out。其中，测试数据从1开始编号。测试数据数目应与problem.conf的case\_count参数一致。  
 
 **2.2 管理 Dashboard**
 
