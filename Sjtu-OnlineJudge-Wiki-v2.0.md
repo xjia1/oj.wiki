@@ -102,7 +102,7 @@ print sum(map(int,raw_input().split()))
 
 题目文件夹示例：[1000的题目文件夹](https://github.com/stfairy/oj/raw/master/1000.zip)  
 
-每道作业题的目录结构为：
+每道题目的目录结构为：
 ```
 /题目文件夹
 	/data
@@ -116,7 +116,7 @@ print sum(map(int,raw_input().split()))
 	solution.cpp  
 ```
 
-problem.conf为作业题参数配置文件，其中参数意义说明如下： 
+problem.conf为题目参数配置文件，其中参数意义说明如下： 
 * title: 填写题目名称，支持中英文，请避免使用特殊符号如“&”、空格、括号等。  
 * author: 题目作者，支持中英文，同样请避免使用特殊符号。  
 * case\_count: 测试数据数目。
