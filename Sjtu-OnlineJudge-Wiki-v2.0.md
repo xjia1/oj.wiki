@@ -124,7 +124,8 @@ problem.conf为题目参数配置文件，其中参数意义说明如下：
 * time\_limit: 程序运行每个测试数据的时间限制，单位为ms。  
 * memory\_limit: 程序运行的空间限制，单位为kB。  
 * secret\_before: 在此时间前题目被隐藏，格式为YYYY-MM-DD HH:MM:SS。  
-另外请特别注意文件应为utf-8编码。
+
+另外请特别注意problem.conf文件应为utf-8编码。
 
 problem.text为题目描述，使用markdown语法。  
 
