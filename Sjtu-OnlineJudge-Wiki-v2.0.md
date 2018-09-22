@@ -157,4 +157,4 @@ data/文件夹中为测试数据，输入数据文件名为*.in，输出文件�
 
 助教可以选择某一个已有的比赛后进行显示、隐藏的操作，同时也可以选择删除不需要的比赛。
 
-Current Admin's Contact: i@evensgn.com
+Current Admin's Contact: zhou.fan@sjtu.edu.cn
